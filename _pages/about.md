@@ -125,9 +125,9 @@ In addition, if you are interested in our research or have any questions, please
 
 ### 2027
 ---
-- ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Yanxin Yang, Yuejun Jiao, Yonghao Yang, Hao Shen, **Ming Hu**, Wei Jiang, and Mingsong Chen, [SafeRouter: Architecture-Agnostic Backdoor Detection for LLM Routers via Gradient-Free Trigger Inversion](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
+-  ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Yanxin Yang, Yuejun Jiao, Yonghao Yang, Hao Shen, **Ming Hu**, Wei Jiang, and Mingsong Chen, [SafeRouter: Architecture-Agnostic Backdoor Detection for LLM Routers via Gradient-Free Trigger Inversion](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
 
-- ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Muyuan Yang, **Ming Hu\***, Fei Gao, Che Pei-Lun, Shuxin Li, Xiang Fu, Bo Ding, and Huaimin Wang\*, [Routing by Features, Not Clients: Feature-Driven Mixture of Experts for Federated LLM Fine-Tuning](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
+-  ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Muyuan Yang, **Ming Hu\***, Fei Gao, Che Peilun, Shuxin Li, Xiang Fu, Bo Ding, and Huaimin Wang\*, [Routing by Features, Not Clients: Feature-Driven Mixture of Experts for Federated LLM Fine-Tuning](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
 
 ### 2026
 ---
