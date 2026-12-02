@@ -41,6 +41,8 @@ In addition, if you are interested in our research or have any questions, please
 
 # 🔥 News
 ### 2026:
+- *2026.12* 🎉 Two paper got accepted by AAAI 2027 (<span style="color:red">CCF-A</span>)!
+- *2026.11* 🎉 One paper got accepted by SCIS (<span style="color:red">CCF-A</span>)!
 - *2026.09* 🎉 One paper got accepted by NeurIPS 2026 (<span style="color:red">CCF-A</span>)!
 - *2026.09* 🎉 Our paper “Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements” won ASE 2026 <span style="color:red">ACM SIGSOFT Distinguished Paper Award</span>!
 - *2026.08* 🎉 One paper got accepted by IoTJ (SCI Q1)!
@@ -120,8 +122,17 @@ In addition, if you are interested in our research or have any questions, please
 
 \# Equal Contribution
 
+
+### 2027
+---
+- ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Yanxin Yang, Yuejun Jiao, Yonghao Yang, Hao Shen, **Ming Hu**, Wei Jiang, and Mingsong Chen, [SafeRouter: Architecture-Agnostic Backdoor Detection for LLM Routers via Gradient-Free Trigger Inversion](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
+
+- ``AAAI 2027`` (<span style="color:red">CCF-A</span>) Muyuan Yang, **Ming Hu\***, Fei Gao, Che Pei-Lun, Shuxin Li, Xiang Fu, Bo Ding, and Huaimin Wang\*, [Routing by Features, Not Clients: Feature-Driven Mixture of Experts for Federated LLM Fine-Tuning](). In Proceedings of AAAI Conference on Artificial Intelligence (AAAI), Accepted, 2027.
+
 ### 2026
 ---
+-   ``SCIS`` (<span style="color:red">CCF-A</span>) Wen Wen, Guangquan Xu, Qi Guo, Wenyu Dong, **Ming Hu**, Xiaofei Xie, Zhilu Zhu, Jian Weng, and Wei Wang, [Bucket Capture: Poisoning via Adversarial Delay and Its Cross-Bucket Trust Defense in Semi-Asynchronous Federated Learning](). SCIENCE CHINA Information Sciences (SCIS), Accepted, 2026. 
+
 -   ``NeurIPS 2026`` (<span style="color:red">CCF-A</span>)   Wenwen He, Wenke Huang, Yiyan Qi, He Li, **Ming Hu**, Yi Liu, and Guansong Pang, [FLoRA-Chef: Making A Good LoRA Recipe in Federated Generalization](). In Proceedings of Annual Conference on Neural Information Processing Systems (NeurIPS), Accepted, 2026. 
 
 -   ``IoTJ`` (SCI Q1) Jiamei Li, Haizhou Wang, Jining Chen, **Ming Hu**, Yangguang Cui, and Junlong Zhou, [Information Scenario-Aware Incentive Mechanisms for Federated Learning Using Game Theory and Reinforcement Learningn](). IEEE Internet of Things Journal, Accepted, 2026. 
