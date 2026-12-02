@@ -41,7 +41,7 @@ In addition, if you are interested in our research or have any questions, please
 
 # 🔥 News
 ### 2026:
-- *2026.12* 🎉 Two paper got accepted by AAAI 2027 (<span style="color:red">CCF-A</span>)!
+- *2026.12* 🎉 Two paper got accepted by AAAI 2027 (<span style="color:red">CCF-A</span>)! Congrats to <span style="color:blue">Muyuan</span>! and <span style="color:blue">Yanxin</span>!
 - *2026.11* 🎉 One paper got accepted by SCIS (<span style="color:red">CCF-A</span>)!
 - *2026.09* 🎉 One paper got accepted by NeurIPS 2026 (<span style="color:red">CCF-A</span>)!
 - *2026.09* 🎉 Our paper “Clarity Is Not Assumed: Understanding LLM-Based Code Generation under Ambiguous Requirements” won ASE 2026 <span style="color:red">ACM SIGSOFT Distinguished Paper Award</span>!
